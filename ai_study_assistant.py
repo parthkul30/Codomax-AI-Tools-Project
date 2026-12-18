@@ -4,7 +4,7 @@ import os
 api_key = os.getenv("from google import genai
 import os
 
-api_key = os.getenv("AQ.Ab8RN6Lt_sQoeigp8Y-jVmZNOrHHcDUoyJ4qbv6mmi2Gm-isOA")
+api_key = os.getenv("GEMINI_API_KEY")
 
 if not api_key:
     raise ValueError("Please set your GEMINI_API_KEY environment variable.")
